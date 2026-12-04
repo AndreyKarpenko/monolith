@@ -3,7 +3,7 @@ import { Pool } from 'pg';
 import { Customer } from './interface';
 import path from 'path';
 import * as fs from 'node:fs';
-import { PostgresService } from './infrastructure/postgres/postgres.service';
+import { PostgresService } from '@infrastructure/postgres/postgres.service';
 
 @Injectable()
 export class AppService {
